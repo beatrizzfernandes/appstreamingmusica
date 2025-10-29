@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CreatorPlatform.Maui.Views.PlaylistsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Playlists">
+    
+    <VerticalStackLayout Padding="16" Spacing="12">
+        <HorizontalStackLayout>
+            <Entry x:Name="txtTitle" Placeholder="Título da playlist" HorizontalOptions="FillAndExpand"/>
+            <Button Text="Criar" Clicked="OnCreateClicked"/>
+        </HorizontalStackLayout>
+
+        <CollectionView x:Name="cvPlaylists">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="12" Margin="0,4" HasShadow="True">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Title}" FontAttributes="Bold"/>
+                            <Label Text="{Binding Description}" FontSize="12"/>
+                            <HorizontalStackLayout Spacing="8">
+                                <Button Text="Editar" CommandParameter="{Binding .}" Clicked="OnEditClicked"/>
+                                <Button Text="Excluir" CommandParameter="{Binding .}" Clicked="OnDeleteClicked"/>
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

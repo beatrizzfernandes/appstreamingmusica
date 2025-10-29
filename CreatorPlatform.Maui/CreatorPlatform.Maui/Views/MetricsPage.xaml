@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CreatorPlatform.Maui.Views.MetricsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Métricas (protótipo)">
+
+	<VerticalStackLayout Padding="16" Spacing="12">
+		<Label Text="Visualizações (mock dos últimos 7 dias)" FontAttributes="Bold"/>
+		<Grid ColumnDefinitions="*,*,*,*,*,*,*" HeightRequest="120" BackgroundColor="#f2f2f2" Padding="8">
+			<BoxView HeightRequest="60"  Grid.Column="0"/>
+			<BoxView HeightRequest="80"  Grid.Column="1"/>
+			<BoxView HeightRequest="50"  Grid.Column="2"/>
+			<BoxView HeightRequest="100" Grid.Column="3"/>
+			<BoxView HeightRequest="70"  Grid.Column="4"/>
+			<BoxView HeightRequest="40"  Grid.Column="5"/>
+			<BoxView HeightRequest="90"  Grid.Column="6"/>
+		</Grid>
+		<Label Text="(Protótipo; sem dados reais ainda)"/>
+	</VerticalStackLayout>
+</ContentPage>
